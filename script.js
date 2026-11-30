@@ -39,7 +39,7 @@ const translations = {
     goalRemaining: "faltam {remaining} seguidores",
     goalProgressAria: "Progresso rumo à meta de seguidores do canal",
     goalSourceNote: "Números lidos do próprio canal; quando o status fica indisponível, mostramos o último valor válido.",
-    linksEyebrow: "02 / ONDE ME ACHAR",
+    linksEyebrow: "06 / ONDE ME ACHAR",
     linksTitle: "Um canal,<br>várias portas<span>.</span>",
     linksIntro: "Tudo leva para fora: aqui é só a entrada. Escolhe a plataforma.",
     linkTwitch: "Twitch",
@@ -51,7 +51,7 @@ const translations = {
     linkPixHint: "apoio ao canal",
     linkYouTubeMusic: "YouTube · Música",
     linkYouTubeMusicHint: "Aqui eu posto vídeos de músicas.",
-    shopEyebrow: "03 / ÁREA DE COMPRAS",
+    shopEyebrow: "02 / ÁREA DE COMPRAS",
     shopTitle: "Equipamento<span class=\"heading-period\">.</span>",
     shopIntro: "Categorias que eu separo por aqui. Tudo abre fora do site.",
     shopFones: "Fones",
@@ -64,7 +64,7 @@ const translations = {
     bookDescription: "Descubra como usar a Inteligência Artificial como um Orquestrador! Neste e-book, Felipe Alexandre ensina a “Fórmula de Ouro” (Papel, Contexto, Tarefa e Formato) para gerar resultados de alta performance. Economize dezenas de horas de trabalho usando a IA para resumir textos, planejar roteiros, redigir e-mails, destravar a criatividade e programar. Saia do nível amador e transforme a tecnologia em um assistente virtual de elite que trabalha 24h por dia para você.",
     bookBuy: "Comprar o e-book",
     shopNote: "Os links da Shopee abrem categorias na loja e carregam a identificação de parceria do canal. Preço e estoque são os que a Shopee mostrar.",
-    setupEyebrow: "04 / MEU SETUP",
+    setupEyebrow: "03 / MEU SETUP",
     setupTitle: "O que tem na minha mesa<span class=\"heading-period\">.</span>",
     setupIntro: "As peças e os periféricos que aparecem nas lives. Onde comprar cada tipo de item está na área de compras aqui em cima.",
     setupPcTitle: "Configuração do PC",
@@ -86,7 +86,7 @@ const translations = {
     setupHeadphones: "Fone",
     setupWebcam: "Webcam",
     setupShopLink: "Ver as categorias de compras",
-    portfolioEyebrow: "05 / FORA DAS LIVES",
+    portfolioEyebrow: "04 / FORA DAS LIVES",
     portfolioTitle: "Também escrevo código<span class=\"heading-period\">.</span>",
     portfolioIntro: "Além das lives, eu recrio e adapto jogos para consoles Nintendo. Fan games, ports e — no futuro — jogos meus.",
     portfolioFanGames: "Fan games",
@@ -160,7 +160,7 @@ const translations = {
     goalRemaining: "{remaining} followers to go",
     goalProgressAria: "Progress toward the channel's follower goal",
     goalSourceNote: "Numbers come from the channel itself; when status is unavailable we keep showing the last valid value.",
-    linksEyebrow: "02 / WHERE TO FIND ME",
+    linksEyebrow: "06 / WHERE TO FIND ME",
     linksTitle: "One channel,<br>many doors<span>.</span>",
     linksIntro: "Every link leads out — this page is just the entrance. Pick a platform.",
     linkTwitch: "Twitch",
@@ -172,7 +172,7 @@ const translations = {
     linkPixHint: "channel support",
     linkYouTubeMusic: "YouTube · Music",
     linkYouTubeMusicHint: "This is where I post music videos.",
-    shopEyebrow: "03 / SHOP",
+    shopEyebrow: "02 / SHOP",
     shopTitle: "Gear<span class=\"heading-period\">.</span>",
     shopIntro: "Categories I put together here. Everything opens off-site.",
     shopFones: "Headphones",
@@ -185,7 +185,7 @@ const translations = {
     bookDescription: "Learn to use Artificial Intelligence as an Orchestrator! In this e-book, Felipe Alexandre teaches the “Golden Formula” (Role, Context, Task and Format) to produce high-performance results. Save dozens of working hours by using AI to summarize texts, plan scripts, draft emails, unlock creativity and program. Move past the amateur level and turn technology into an elite virtual assistant that works for you 24 hours a day.",
     bookBuy: "Buy the e-book",
     shopNote: "Shopee links open store categories and carry the channel's partnership ID. Prices and stock are whatever Shopee shows.",
-    setupEyebrow: "04 / MY SETUP",
+    setupEyebrow: "03 / MY SETUP",
     setupTitle: "What is on my desk<span class=\"heading-period\">.</span>",
     setupIntro: "The parts and peripherals you see on stream. Where to buy each kind of item is in the shop area above.",
     setupPcTitle: "PC build",
@@ -207,7 +207,7 @@ const translations = {
     setupHeadphones: "Headphones",
     setupWebcam: "Webcam",
     setupShopLink: "See the shop categories",
-    portfolioEyebrow: "05 / OFF AIR",
+    portfolioEyebrow: "04 / OFF AIR",
     portfolioTitle: "I write code too<span class=\"heading-period\">.</span>",
     portfolioIntro: "Beyond streams, I recreate and adapt games for Nintendo consoles. Fan games, ports and — eventually — my own games.",
     portfolioFanGames: "Fan games",
@@ -247,7 +247,7 @@ translations.es = {"title":"AgonisingBasher — canal, streams y proyectos","met
 translations.fr = {"title":"AgonisingBasher — chaîne, streams et projets","metaDescription":"L'environnement de la chaîne AgonisingBasher : statut du direct, abonnés, liens Twitch, YouTube, Kick et Discord, et les projets de fan games.","navLabel":"Navigation principale","navGoal":"Abonnés","navConnect":"Où me trouver","navPortfolio":"Projets","navShop":"Achats","navSetup":"Configuration","switchLanguage":"Changer la langue en anglais","brandAria":"AgonisingBasher, accueil","heroEyebrow":"Chaîne en direct · discutez dans le chat","heroTitle":"Rejoignez le direct.<br><span>Le fun est garanti.</span>","heroDescription":"Salut, je suis streameur, j'adore discuter avec le chat, je suis taquin, je ris facilement et je joue à toutes sortes de jeux.","heroFollow":"Suivre sur Twitch","heroWatch":"Regarder maintenant","heroProjects":"Voir les projets","heroChannelSince":"En direct depuis mars 2020","heroAvatarAlt":"Icône de chaîne AgonisingBasher","liveStateLive":"EN DIRECT","liveStateOffline":"OFFLINE","liveStateUnknown":"Statut indisponible","livePlayerAria":"Lecteur Twitch d’AgonisingBasher","livePlayerLabel":"DIRECT DE LA CHAÎNE","livePlayerTitle":"Lecteur Twitch d’AgonisingBasher","liveOpen":"Ouvrir sur Twitch","liveNowTitle":"Titre du direct","liveNowPlaying":"En jeu","liveViewers":"Spectateurs","heroFooter":"UN COIN DE LA CHAÎNE, FAIT PAR MOI","heroScroll":"DÉFILEZ POUR DÉCOUVRIR","bannerAlt":"Art de la bannière de la chaîne AgonisingBasher","goalEyebrow":"01 / OBJECTIF CANAL","goalTitle":"Il en reste peu<span class=\"heading-period\">.</span>","goalIntro":"L'objectif est ce que la chaîne elle-même affiche sur le panneau des abonnés.","goalCurrentLabel":"Abonnés","goalTargetLabel":"Objectif","goalRemaining":"il manque {remaining} abonnés","goalProgressAria":"Progrès vers l'objectif d'abonnés à la chaîne","goalSourceNote":"Chiffres lus sur la chaîne elle-même ; quand le statut devient indisponible, on garde la dernière valeur valide.","linksEyebrow":"02 / OÙ ME TROUVER","linksTitle":"Une chaîne,<br>plusieurs portes<span>.</span>","linksIntro":"Tout mène à l'extérieur : voici juste l'entrée. Choisissez la plateforme.","linkTwitch":"Twitch","linkYouTube":"YouTube","linkKick":"Kick","linkInstagram":"Instagram","linkDiscord":"Discord","linkPix":"LivePix (Pix)","linkPixHint":"soutien à la chaîne","linkYouTubeMusic":"YouTube · Musique","linkYouTubeMusicHint":"Ici, je poste des clips vidéo.","shopEyebrow":"03 / ZONE COMMERCIALE","shopTitle":"Matériel<span class=\"heading-period\">.</span>","shopIntro":"Catégories que je sépare ici. Tout s'ouvre en dehors du site Web.","shopFones":"Casques","shopElectronics":"Accessoires électroniques","shopCameras":"Caméras et drones","shopComputer":"Accessoires informatiques","shopMobile":"Mobiles en général","bookEyebrow":"LIVRE ÉLECTRONIQUE DE LA CHAÎNE","bookTitle":"Dominando a IA","bookDescription":"Découvrez comment utiliser l'Intelligence Artificielle comme Orchestrateur ! Dans cet e-book, Felipe Alexandre enseigne la « Formule d'Or » (Rôle, Contexte, Tâche et Format) pour générer des résultats performants. Économisez des dizaines d'heures de travail en utilisant l'IA pour résumer des textes, planifier des scripts, rédiger des e-mails, libérer la créativité et programmer. Abandonnez le niveau amateur et transformez la technologie en un assistant virtuel d'élite qui travaille pour vous 24 heures sur 24.","bookBuy":"Acheter le livre électronique","shopNote":"Les liens Shopee ouvrent des catégories dans le magasin et portent l'identifiant de partenariat de la chaîne. Le prix et le stock sont ce que Shopee affiche.","setupEyebrow":"04 / MA CONFIGURATION","setupTitle":"Qu'y a-t-il sur mon bureau<span class=\"heading-period\">.</span>","setupIntro":"Les pièces et les périphériques qu'on voit dans les directs. Où acheter chaque type de produit se trouve dans la zone achats juste au-dessus.","setupPcTitle":"Configuration du PC","setupGearTitle":"Périphériques","setupCpu":"Processeur","setupCooler":"Water cooler","setupBoard":"Carte mère","setupFans":"Ventilateurs","setupRam":"Mémoire","setupGpu":"Carte vidéo","setupStorage":"Stockage","setupPsu":"Alimentation","setupMonitorMain":"Écran principal","setupMonitorSecond":"Écran secondaire","setupMouse":"Souris","setupKeyboard":"Clavier","setupMousepad":"Tapis de souris","setupHeadset":"Casque-micro","setupHeadphones":"Casque","setupWebcam":"Webcam","setupShopLink":"Voir les catégories d'achats","portfolioEyebrow":"05 / HORS DIRECTS","portfolioTitle":"J'écris aussi du code<span class=\"heading-period\">.</span>","portfolioIntro":"En dehors des directs, je recrée et j'adapte des jeux pour consoles Nintendo. Fan games, ports et — bientôt — mes propres jeux.","portfolioFanGames":"Fan games","portfolioPorts":"Ports pour Nintendo DSi et Wii U","portfolioOwnGames":"Jeux personnels, toujours en idées","portfolioCta":"Voir le portfolio","footerCredit":"FAIT AVEC CURIOSITÉ, PAR AGONISINGBASHER","feedbackLink":"COMMENTAIRES / BOGUES ↗","feedbackInvite":"Vous avez trouvé un bug ou avez une suggestion ?","feedbackInviteLink":"Envoyer des commentaires ↗","feedbackTitle":"Commentaires et bugs | AgonisantBasher","feedbackMetaDescription":"Envoyez des commentaires, des suggestions ou des rapports de bogues au site Web de la chaîne AgonisingBasher.","feedbackEyebrow":"RÉTROACTION DIRECTE","feedbackHeading":"Idées et bugs.<br><span>Envoyez-les.</span>","feedbackIntro":"Vous avez trouvé quelque chose de cassé ou vous avez une suggestion ? Dites-moi ce qui s'est passé, joignez des captures d'écran ou une courte vidéo et envoyez-la-moi directement.","feedbackBack":"← Retour au site Web","feedbackCategoryLabel":"Catégorie","feedbackAsideTitle":"Un rapport utile.","feedbackAsideText":"Dites où cela s'est produit, à quoi vous vous attendiez et comment le reproduire. Des captures et une courte vidéo aident beaucoup.","feedbackAsideNote":"N'envoyez pas de mots de passe, de données personnelles sensibles ou de fichiers privés.","feedbackFormTitle":"Envoyez votre message","feedbackNameLabel":"Nom *","feedbackEmailLabel":"Contact (e-mail) *","feedbackTitleLabel":"Titre *","feedbackDescriptionLabel":"Description *","feedbackImagesLabel":"Images (jusqu'à 5)","feedbackImagesHint":"Jusqu'à 5 images. Les grandes photos sont réduites avant l’expédition.","feedbackVideoLabel":"Vidéo (jusqu'à 1)","feedbackVideoHint":"Une vidéo jusqu'à 20 Mo.","feedbackSubmit":"Envoyer des commentaires","feedbackPrivacy":"La soumission utilise un service de formulaires externe et est envoyée par courrier électronique au développeur. N'envoyez pas de mots de passe, de données personnelles sensibles ou de fichiers privés.","backToTop":"RETOUR EN HAUT ↑"};
 // Sponsor panel strings, matching the portfolio's existing four languages.
 Object.assign(translations["pt-BR"], {
-  sponsorEyebrow: "PARCERIA / PATROCÍNIO",
+  sponsorEyebrow: "05 / PARCERIA / PATROCÍNIO",
   sponsorKicker: "PARCEIRO DAS LIVES",
   sponsorBrandSub: "Planejamento para seus próximos objetivos.",
   sponsorOffer: "Veio pelas lives do Felipe? Consulte um desconto especial no seu consórcio.",
@@ -257,7 +257,7 @@ Object.assign(translations["pt-BR"], {
   sponsorDisclaimer: "Publicidade. Descontos e condições sujeitos à confirmação com o consultor. Consórcio não garante contemplação imediata."
 });
 Object.assign(translations["en"], {
-  sponsorEyebrow: "PARTNERSHIP / SPONSORSHIP",
+  sponsorEyebrow: "05 / PARTNERSHIP / SPONSORSHIP",
   sponsorKicker: "LIVE STREAM PARTNER",
   sponsorBrandSub: "Planning for your next goals.",
   sponsorOffer: "Found us through Felipe's streams? Ask about a special discount on your consortium plan.",
@@ -267,7 +267,7 @@ Object.assign(translations["en"], {
   sponsorDisclaimer: "Advertisement. Discounts and conditions must be confirmed with the consultant. Consortium plans do not guarantee immediate award."
 });
 Object.assign(translations["es"], {
-  sponsorEyebrow: "COLABORACIÓN / PATROCINIO",
+  sponsorEyebrow: "05 / COLABORACIÓN / PATROCINIO",
   sponsorKicker: "COLABORADOR DE LOS DIRECTOS",
   sponsorBrandSub: "Planificación para tus próximos objetivos.",
   sponsorOffer: "¿Vienes de los directos de Felipe? Consulta un descuento especial en tu consorcio.",
@@ -277,7 +277,7 @@ Object.assign(translations["es"], {
   sponsorDisclaimer: "Publicidad. Descuentos y condiciones sujetos a confirmación con el asesor. El consorcio no garantiza adjudicación inmediata."
 });
 Object.assign(translations["fr"], {
-  sponsorEyebrow: "PARTENARIAT / SPONSORING",
+  sponsorEyebrow: "05 / PARTENARIAT / SPONSORING",
   sponsorKicker: "PARTENAIRE DES LIVES",
   sponsorBrandSub: "Planifiez vos prochains objectifs.",
   sponsorOffer: "Vous venez des lives de Felipe ? Renseignez-vous sur une remise spéciale pour votre consórcio.",
